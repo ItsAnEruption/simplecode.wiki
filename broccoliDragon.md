@@ -1,0 +1,1 @@
+We all know dragons don't exist, or eat broccoli as a matter of fact, but its fun to imagine. broccoliDragon is a simple animation, if you can call it that, which shows a dragon in the background, while making it see broccoli. Weird, right?
